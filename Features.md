@@ -1,20 +1,21 @@
 # Rubik's Cube Timer Features
 
-## Current Features👨‍💻
- - So far nothing...📭
+## Current Features 👨‍💻
+ - Start/Stop button ⏹
+ - Timer function ⏱
+ - Save time automatically to a file 💾
+ - Show the timer ⏱
+ - Statistics 📈
+>  - Current average of 5 (WCA Rules) 5️⃣
+ - Export times to a text file ⬇
 
-## To Be Added🛠
- - Start/Stop button
- - Timer function
- - Save time automatically to a file
+## To Be Added 🛠
  - Manually add time
- - Show the timer
  - Statistics
 >  - Best time
 >  - Worst time
 >  - Total average
->  - Average of 5 (WCA Rules)
->  - Average of 12 (WCA Rules)
+>  - Current average of 12 (WCA Rules)
 >  - Best average of 5 (WCA Rules)
 >  - Best average of 12 (WCA Rules)
  - Different sessions
@@ -30,6 +31,5 @@
 >  - Clock
 >  - Megaminx
 >  - Skewb
- - Export times to a text file
  - 15 second inspection time (WCA Rules)
  - Remove certain times
