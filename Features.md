@@ -7,6 +7,7 @@
  - Show the timer ⏱
  - Statistics 📈
 >  - Current average of 5 (WCA Rules) 5️⃣
+>  - Total average
  - Export times to a text file ⬇
 
 ## To Be Added 🛠
@@ -14,7 +15,6 @@
  - Statistics
 >  - Best time
 >  - Worst time
->  - Total average
 >  - Current average of 12 (WCA Rules)
 >  - Best average of 5 (WCA Rules)
 >  - Best average of 12 (WCA Rules)
