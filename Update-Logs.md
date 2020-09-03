@@ -4,7 +4,15 @@
 
 ***
 
-## Version 3.0.0
+## Version 3.1.0 Statistics Update
+### Added
+ - Total Mean statistic
+### Changed
+ - The positioning of statistic title, and the current average of 5.
+
+***
+
+## Version 3.0.0 UI & Statistics Update
 ### Added
  - Title of program
  - Current average of 5 statistic
@@ -16,7 +24,7 @@
 
 ***
 
-## Version 2.0.0 (working from now onwards)
+## Version 2.0.0 Timer & UI Update (working from now onwards)
 ### Added
  - Timer function
  - Button for starting the timer
@@ -26,7 +34,7 @@
 
 ***
 
-## Version 1.0.0
+## Version 1.0.0 Timer Update
 ### Added
  - Main code frame (for it to work)
  - Timer button (not functional)
