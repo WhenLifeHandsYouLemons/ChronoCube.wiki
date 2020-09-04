@@ -1,5 +1,8 @@
 # Screenshots 📸
 
+## Version 3.2.0
+![](https://lh3.googleusercontent.com/-9GbQFu0e8us/X1IpPbGvEOI/AAAAAAAADZ4/UQHp7QcDvdkLGZFYh5zrkYn1ZL6ektptQCK8BGAsYHg/s0/2020-09-04.png)
+
 ## Version 3.1.1
 ![](https://lh3.googleusercontent.com/-zDC9gEhmqeE/X1G8kyxlH8I/AAAAAAAADZk/MxVsJHfLDyIrJujb42pPg1xxPxNcmdWOgCK8BGAsYHg/s0/2020-09-03.png)
 
