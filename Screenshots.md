@@ -1,6 +1,6 @@
 # Screenshots 📸
 
-## Version 3.2.0
+## Version 3.1.1
 ![](https://lh3.googleusercontent.com/-zDC9gEhmqeE/X1G8kyxlH8I/AAAAAAAADZk/MxVsJHfLDyIrJujb42pPg1xxPxNcmdWOgCK8BGAsYHg/s0/2020-09-03.png)
 
 ## Version 3.0.0
