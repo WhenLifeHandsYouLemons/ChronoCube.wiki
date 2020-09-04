@@ -4,6 +4,17 @@
 
 ***
 
+## Version 3.2.0 Statistics Update
+
+### Added
+ - Current Average Of 12 statistic
+ - Folder for fonts needed for app
+
+### Changed
+ - Place where sessions files are stored
+
+***
+
 ## Version 3.1.1 Statistics Update
 
 ### Changed
@@ -14,7 +25,7 @@
 ## Version 3.1.0 Statistics Update
 
 ### Added
- - Total Mean statistic
+ - Total Average statistic
 
 ### Changed
  - The positioning of statistic title, and the current average of 5.
