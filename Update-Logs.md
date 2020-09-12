@@ -3,6 +3,16 @@
 ## Next version will come soon!
 
 ***
+## Version 3.3.0 Statistics Update
+
+### Added
+ - Best Average Of 5 statistic
+ - Best Average Of 12 statistic
+ - Average Of 5 file
+ - Average Of 12 file
+ - Information Section
+
+***
 
 ## Version 3.2.0 Statistics Update
 
