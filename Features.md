@@ -11,13 +11,13 @@
 >  - Best average of 5 (WCA Rules) 5️⃣
 >  - Best average of 12 (WCA Rules)
 >  - Total average
+>  - Best time
+>  - Worst time
  - Export times to a text file ⬇
 
 ## To Be Added 🛠
  - Manually add time
  - Statistics
->  - Best time
->  - Worst time
  - Different sessions
  - Cube scrambler
 >  - 2x2
