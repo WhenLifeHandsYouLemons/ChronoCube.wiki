@@ -6,7 +6,6 @@
 ## Version 3.4.0 Statistics Update
 
 ### Added
- - Best Average Of 100 statistic
  - Clear times function
  - Best time
  - Worst time
