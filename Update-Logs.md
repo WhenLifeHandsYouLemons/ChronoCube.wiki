@@ -3,6 +3,20 @@
 ## Next version will come soon!
 
 ***
+## Version 3.4.0 Statistics Update
+
+### Added
+ - Best Average Of 100 statistic
+ - Clear times function
+ - Best time
+ - Worst time
+
+### Changed
+ - Ordering of statistics display
+
+***
+
+***
 ## Version 3.3.0 Statistics Update
 
 ### Added
