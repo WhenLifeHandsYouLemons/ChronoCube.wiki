@@ -14,8 +14,6 @@
  - Ordering of statistics display
 
 ***
-
-***
 ## Version 3.3.0 Statistics Update
 
 ### Added
