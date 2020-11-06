@@ -11,13 +11,13 @@
 >  - Best average of 5 (WCA Rules) 5️⃣
 >  - Best average of 12 (WCA Rules)
 >  - Total average
->  - Best time
->  - Worst time
+>  - Best time ✔
+>  - Worst time ❌
  - Export times to a text file ⬇
+ - Remove all times 🚮
 
 ## To Be Added 🛠
  - Manually add time
- - Statistics
  - Different sessions
  - Cube scrambler
 >  - 2x2
@@ -33,4 +33,3 @@
 >  - Skewb
  - 15 second inspection time (WCA Rules)
  - Remove certain times
- - Remove all times
